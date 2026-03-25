@@ -12,15 +12,14 @@
         <button id="new-game-button">New Game</button>
     </div>
     <div id="text-area">
-        Text goes here
+        Click "New Game" to start!
+    </div>
+    <div class="input-container">
+        <input type="text" id="typing-input" placeholder="Start typing here..." disabled autocomplete="off">
     </div>
     <div id="results-area">
-        <div id="current-score">
-            Your Typing speed is XYZ.
-        </div>
-        <div id="best-score">
-            Best Record is XYZ.
-        </div>
+        <div id="current-score">Your Typing speed is <span id="wpm">0</span> WPM.</div>
+        <div id="best-score">Best Record is <span id="best-wpm">0</span> WPM.</div>
     </div>
     <script src="script.js"></script>
 </body>
